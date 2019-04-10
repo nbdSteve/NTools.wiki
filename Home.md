@@ -3,7 +3,7 @@ Thank you for choosing to use NTools! Please refer to the tabs in the wiki to be
 
 ---
 
-* [Installation Guide](https://github.com/nbdSteve/Ntools/wiki/Installation-Guide) *(in progress)*
+* [Installation Guide](https://github.com/nbdSteve/Ntools/wiki/Installation-Guide)
 * [Command Usage](https://github.com/nbdSteve/Ntools/wiki/Command-Usage) *(in progress)*
 * [Configuration](https://github.com/nbdSteve/Ntools/wiki/Configuration) *(in progress)*
 
