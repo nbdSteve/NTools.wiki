@@ -4,7 +4,7 @@ The base commands for NTools are: `/nt`, and `/tools`.
 ### Base / Gui Command
 **`/nt`**, **`/tools`**<br>
 **Permission**: ntools.gui<br>
-Will open the NTools multi tools configuration gui for the player who issued the command.
+Will open the purchase tools gui for the player who issued the command.
 
 ---
 
@@ -19,6 +19,13 @@ Will send the player who issued the command the help message from the messages.y
 **`/nt r`**, **`/nt reload`**<br>
 **Permission**: ntools.admin<br>
 Will reload all of the configuration files and internal maps associated with the plugin.
+
+---
+
+### Multi Tool Configuration Command
+**`/nt c`**, **`/nt config`**
+**Permission**: ntools.gui.mutli
+Will open the NTools multi tools configuration gui for the player who issued the command.
 
 ---
 
