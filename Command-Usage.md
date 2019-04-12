@@ -23,8 +23,8 @@ Will reload all of the configuration files and internal maps associated with the
 ---
 
 ### Multi Tool Configuration Command
-**`/nt c`**, **`/nt config`**
-**Permission**: ntools.gui.mutli
+**`/nt c`**, **`/nt config`**<br>
+**Permission**: ntools.gui.multi<br>
 Will open the NTools multi tools configuration gui for the player who issued the command.
 
 ---
